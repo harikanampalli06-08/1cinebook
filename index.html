@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CineBook - Seats</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<header class="top">
+    <a class="brand" href="home.html">🎬 CineBook</a>
+    <nav>
+        <a href="http://127.0.0.1:5500/home.html">cinebook</a>
+        <a href= "Home.html">Home</a>
+        <br>
+        <a class="active" href="index.html">Seats</a>
+        <a href="food.html">Food</a>
+        <a href="payment.html">Payment</a>
+        <a href="receipt.html">Receipt</a>
+    </nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+    <p class="eyebrow">STEP 1 / 4</p>
+    <h1>Choose your seats</h1>
+    <p>Tap available seats to select or deselect them.</p>
+</section>
+
+<section class="movie-card">
+    <div class="poster" id="poster">🎥</div>
+
+    <div>
+        <h2 id="movieTitle">Movie</h2>
+        <p id="movieMeta">Cinema • Movie selected</p>
+
+        <label for="movie">Choose movie</label>
+
+        <select id="movie">
+            <option value="Interstellar|150|🌌">
+                Interstellar
+            </option>
+            <option value="The Avengers|180|🦸">
+                The Avengers
+            </option>
+            <option value="Inside Out 2|140|🌈">
+                Inside Out 2
+            </option>
+            <option value="Spider-Man|160|🕷️">
+                Spider-Man
+            </option>
+        </select>
+
+        <p class="muted">
+            Ticket price:
+            <strong id="ticketPrice">₹150</strong>
+            per seat
+        </p>
+    </div>
+</section>
+
+<section class="panel">
+
+    <div class="screen">SCREEN THIS WAY</div>
+
+    <div class="legend">
+        <span>
+            <i class="seat available"></i> Available
+        </span>
+        <span>
+            <i class="seat selected"></i> Selected
+        </span>
+        <span>
+            <i class="seat booked"></i> Booked
+        </span>
+    </div>
+
+    <div id="seatGrid" class="seat-grid"></div>
+
+</section>
+
+<section class="panel summary">
+    <h2>Booking Summary</h2>
+
+    <p>
+        Selected Seats:
+        <strong id="selectedSeats">None</strong>
+    </p>
+
+    <p>
+        Seat Count:
+        <strong id="seatCount">0</strong>
+    </p>
+
+    <p>
+        Total Ticket Price:
+        <strong id="ticketTotal">₹0</strong>
+    </p>
+
+    <button class="btn primary" id="continueBtn">
+        Continue to Food →
+    </button>
+
+    <button class="btn secondary" id="clearBtn">
+        Clear Selection
+    </button>
+</section>
+
+</main>
+
+<footer>CineBook • Step 1 of 4</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

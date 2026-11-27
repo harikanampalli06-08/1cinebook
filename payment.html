@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>CineBook - Payment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+    <a class="brand" href="home.html">🎬 CineBook</a>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="index.html">Seats</a>
+        <a href="food.html">Food</a>
+        <a class="active" href="payment.html">Payment</a>
+        <a href="receipt.html">Receipt</a>
+    </nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+    <p class="eyebrow">STEP 3 / 4</p>
+    <h1>Payment summary</h1>
+    <p>Review your booking before completing demo checkout.</p>
+</section>
+
+<section class="panel">
+
+    <h2>Booking details</h2>
+
+    <div id="paymentDetails"></div>
+
+    <hr>
+
+    <p>
+        Tickets:
+        <strong id="ticketAmount">₹0</strong>
+    </p>
+
+    <p>
+        Food:
+        <strong id="foodAmount">₹0</strong>
+    </p>
+
+    <h2 class="total">
+        Grand Total:
+        <span id="grandTotal">₹0</span>
+    </h2>
+
+    <h3>Payment method</h3>
+
+    <div class="pay-options">
+        <label>
+            <input type="radio" name="pay" value="UPI" checked>
+            UPI (demo)
+        </label>
+
+        <label>
+            <input type="radio" name="pay" value="Card">
+            Card (demo)
+        </label>
+
+        <label>
+            <input type="radio" name="pay" value="Cash at counter">
+            Cash at counter
+        </label>
+    </div>
+
+    <p class="muted">
+        Demo only: no real payment is collected.
+        Do not enter actual payment credentials.
+    </p>
+
+    <button class="btn primary" id="payBtn">
+        Confirm Demo Booking
+    </button>
+
+    <a class="btn secondary" href="food.html">
+        ← Back to Food
+    </a>
+
+</section>
+
+</main>
+
+<footer>CineBook • Step 3 of 4</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>CineBook - Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+    <a class="brand" href="home.html">🎬 CineBook</a>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="index.html">Seats</a>
+        <a class="active" href="food.html">Food</a>
+        <a href="payment.html">Payment</a>
+        <a href="receipt.html">Receipt</a>
+    </nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+    <p class="eyebrow">STEP 2 / 4</p>
+    <h1>Snacks for your show</h1>
+    <p>Make your movie experience extra tasty.</p>
+</section>
+
+<div id="foodGrid" class="food-grid"></div>
+
+<section class="panel summary">
+    <h2>Your food order</h2>
+
+    <div id="foodSummary">No items selected</div>
+
+    <p>
+        Food total:
+        <strong id="foodTotal">₹0</strong>
+    </p>
+
+    <button class="btn primary" id="toPayment">
+        Proceed to Payment →
+    </button>
+
+    <a class="btn secondary" href="index.html">
+        ← Back to Seats
+    </a>
+</section>
+
+</main>
+
+<footer>CineBook • Step 2 of 4</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

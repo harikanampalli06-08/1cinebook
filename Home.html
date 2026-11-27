@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CineBook | Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-body">
+
+<header class="top">
+    <a class="brand" href="home.html">🎬 CineBook</a>
+    <nav>
+        <a class="active" href="home.html">Home</a>
+        <a href="index.html">Seats</a>
+        <a href="food.html">Food</a>
+        <a href="receipt.html">Receipt</a>
+    </nav>
+</header>
+
+<main class="container">
+
+<section class="home-hero">
+    <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT MOVIE NIGHT</p>
+        <h1>Big screen.<br>
+            <span>Big feelings.</span>
+        </h1>
+        <p>Find your movie, choose your seats
+           and grab your favourite snacks.</p>
+        <a href="#movies" class="btn primary">
+            Explore Movies ↓
+        </a>
+    </div>
+
+    <div class="hero-art">
+        <div class="ticket-art">🎟️</div>
+        <div class="floating-popcorn">🍿</div>
+        <div class="floating-star">✨</div>
+    </div>
+</section>
+
+<section id="movies">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">NOW SHOWING</p>
+            <h2>Pick your movie</h2>
+        </div>
+        <span class="muted">Choose a title to start booking</span>
+    </div>
+
+    <div class="movie-list">
+
+        <!-- Movie 1 -->
+        <article class="movie-tile">
+            <div class="movie-poster poster-space">
+                <span class="poster-tag">SCI-FI</span>
+                <div class="poster-emoji">🌌</div>
+                <h3>INTERSTELLAR</h3>
+                <p>Beyond the stars</p>
+            </div>
+
+            <div class="tile-info">
+                <div>
+                    <h3>Interstellar</h3>
+                    <p>Science Fiction • 2h 49m</p>
+                </div>
+
+                <span class="price">₹150</span>
+
+                <button class="btn primary book"
+                    data-movie="Interstellar"
+                    data-price="150"
+                    data-emoji="🌌">
+                    Book Now
+                </button>
+            </div>
+        </article>
+
+        <!-- Movie 2 -->
+        <article class="movie-tile">
+            <div class="movie-poster poster-hero">
+                <span class="poster-tag">ACTION</span>
+                <div class="poster-emoji">🦸</div>
+                <h3>THE AVENGERS</h3>
+                <p>United they stand</p>
+            </div>
+
+            <div class="tile-info">
+                <div>
+                    <h3>The Avengers</h3>
+                    <p>Action • 2h 23m</p>
+                </div>
+
+                <span class="price">₹180</span>
+
+                <button class="btn primary book"
+                    data-movie="The Avengers"
+                    data-price="180"
+                    data-emoji="🦸">
+                    Book Now
+                </button>
+            </div>
+        </article>
+
+        <!-- Movie 3 -->
+        <article class="movie-tile">
+            <div class="movie-poster poster-happy">
+                <span class="poster-tag">ANIMATION</span>
+                <div class="poster-emoji">🌈</div>
+                <h3>INSIDE OUT 2</h3>
+                <p>Feel every emotion</p>
+            </div>
+
+            <div class="tile-info">
+                <div>
+                    <h3>Inside Out 2</h3>
+                    <p>Animation • 1h 36m</p>
+                </div>
+
+                <span class="price">₹140</span>
+
+                <button class="btn primary book"
+                    data-movie="Inside Out 2"
+                    data-price="140"
+                    data-emoji="🌈">
+                    Book Now
+                </button>
+            </div>
+        </article>
+
+        <!-- Movie 4 -->
+        <article class="movie-tile">
+            <div class="movie-poster poster-web">
+                <span class="poster-tag">ADVENTURE</span>
+                <div class="poster-emoji">🕷️</div>
+                <h3>SPIDER-MAN</h3>
+                <p>Friendly neighbourhood hero</p>
+            </div>
+
+            <div class="tile-info">
+                <div>
+                    <h3>Spider-Man</h3>
+                    <p>Adventure • 2h 10m</p>
+                </div>
+
+                <span class="price">₹160</span>
+
+                <button class="btn primary book"
+                    data-movie="Spider-Man"
+                    data-price="160"
+                    data-emoji="🕷️">
+                    Book Now
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="how panel">
+    <h2>Book in 4 simple steps</h2>
+
+    <div class="steps">
+        <div>
+            <span>01</span>
+            <h3>Choose seats</h3>
+            <p>Pick your favourite spots.</p>
+        </div>
+
+        <div>
+            <span>02</span>
+            <h3>Order snacks</h3>
+            <p>Add treats before the show.</p>
+        </div>
+
+        <div>
+            <span>03</span>
+            <h3>Review payment</h3>
+            <p>See your full booking total.</p>
+        </div>
+
+        <div>
+            <span>04</span>
+            <h3>Get receipt</h3>
+            <p>View or print your receipt.</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>🎬 CineBook • Movie time made simple</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
+

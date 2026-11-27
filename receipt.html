@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>CineBook - Receipt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+    <a class="brand" href="home.html">🎬 CineBook</a>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="index.html">Seats</a>
+        <a href="food.html">Food</a>
+        <a href="payment.html">Payment</a>
+        <a class="active" href="receipt.html">Receipt</a>
+    </nav>
+</header>
+
+<main class="container">
+
+<section class="hero">
+    <p class="eyebrow">STEP 4 / 4</p>
+    <h1>Your booking receipt</h1>
+    <p>Booking summary for your movie experience.</p>
+</section>
+
+<section class="panel receipt" id="receiptDetails"></section>
+
+<button class="btn primary" onclick="window.print()">
+    Print Receipt
+</button>
+
+<a class="btn secondary" href="home.html">
+    Book another movie
+</a>
+
+</main>
+
+<footer>CineBook • Step 4 of 4</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
